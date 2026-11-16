@@ -49,5 +49,19 @@ Get a key: https://adradarmcp.cloud/en/pay?provider=polar&plan=test&utm_source=g
 - "Score this ad copy and tell me what to fix before I launch it."
 - "What are the top TikTok ads in the UK this month, and what objective are they optimizing for?"
 
+## Pay per call over x402 (no account, no API key)
+Agents that hold USDC can skip sign-up and pay each call directly:
+
+| What | Value |
+|---|---|
+| Spec | https://adradarmcp.cloud/openapi.json (OpenAPI 3.1) |
+| Endpoints | `POST https://adradarmcp.cloud/v1/ads/spy`, `/v1/ads/evaluate`, `/v1/ads/google` |
+| Price | $0.01 USDC per call, `scheme: exact` |
+| Chains | Base, Polygon, Arbitrum, Optimism, Avalanche |
+| Challenge | HTTP 402 + x402 v2 body with `accepts[]` and a base64 `PAYMENT-REQUIRED` header |
+| Pay | Sign one `accepts[]` entry, retry with header `PAYMENT-SIGNATURE`; the 200 carries `PAYMENT-RESPONSE` with the settlement transaction |
+
+Settlement runs through Circle Gateway. Unpaid calls are never billed; failed or empty scans are refunded. A plain `GET` on a paid path returns the same 402 challenge, so agents and directories can read the price without paying.
+
 ## Data and privacy
 AdRadar only reads ads that Meta and TikTok publish in their public ad libraries. Privacy policy: https://adradarmcp.cloud/en/privacy
