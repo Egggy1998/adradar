@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "adradar-mcp",
+  "version": "1.0.0",
+  "description": "Competitor ad research: search public Meta (Facebook, Instagram) ads and a domain's Google ads, scored by run time, hook, angle and a 0-100 Winning Score, and evaluate ad copy. Sign in with your AdRadar account.",
+  "author": {
+    "name": "AdRadar",
+    "email": "egg@adradarmcp.cloud",
+    "url": "https://adradarmcp.cloud/en/"
+  },
+  "homepage": "https://adradarmcp.cloud/en/",
+  "repository": "https://github.com/Egggy1998/adradar",
+  "license": "MIT",
+  "keywords": ["ads", "ad library", "competitor research", "meta ads", "google ads", "marketing", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "adradar": {
+          "trust": "untrusted",
+          "costs": {
+            "ad_radar_spy": 1,
+            "ad_radar_google": 1,
+            "ad_radar_evaluate": 1,
+            "ad_radar_balance": 0
+          },
+          "spend_limit": 20,
+          "cost_unit": "credits"
+        }
+      }
+    }
+  }
+}

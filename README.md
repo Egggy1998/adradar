@@ -4,7 +4,7 @@
 
 <img src="assets/adradar-logo.svg" alt="AdRadar" height="48">
 
-Competitor ad research inside your AI agent. Ask Claude, ChatGPT or Cursor which Meta and TikTok ads your competitors keep running, and get them scored and explained.
+Competitor ad research inside your AI agent. Ask Claude, ChatGPT or Cursor which Meta and Google ads your competitors keep running, and get them scored and explained.
 
 - **Website:** https://adradarmcp.cloud/en/?utm_source=github&utm_medium=directory&utm_campaign=launch_w1
 - **MCP endpoint (Streamable HTTP):** `https://adradarmcp.cloud/mcp`
@@ -17,11 +17,13 @@ Competitor ad research inside your AI agent. Ask Claude, ChatGPT or Cursor which
 | Tool | What it does | Cost |
 |---|---|---|
 | `ad_radar_spy` | Search the public Meta Ad Library by keyword and country. Returns active ads with run time, creative reuse, hook type, angle, audience, CTA strength, urgency, price, guarantee and social proof signals. Default country: US. | 1 credit |
-| `ad_radar_tiktok_top` | Top TikTok auction ads from TikTok Creative Center for a country: CTR, likes, budget tier, objective, video URL. | 1 credit |
+| `ad_radar_google` | A domain's or advertiser's Google ads (Search, Display, YouTube) from the Google Ads Transparency Center, with first shown, last shown and days running. | 1 credit |
 | `ad_radar_evaluate` | Score any ad copy on a 10-dimension marketing matrix, no scraping. | 1 credit |
 | `ad_radar_balance` | Remaining credits. | Free |
 
 ## Setup
+**Hermes Agent:** `hermes plugins install adradar-mcp`, then `hermes mcp login adradar` to sign in. Package: [`hermes-plugin/`](hermes-plugin/).
+
 **Claude (claude.ai / desktop) and ChatGPT:** add a custom connector with URL `https://adradarmcp.cloud/mcp` and sign in when prompted (OAuth 2.1). You can also use `https://adradarmcp.cloud/mcp?key=<your API key>`.
 
 **Claude Code:**
@@ -47,7 +49,7 @@ Get a key: https://adradarmcp.cloud/en/pay?provider=polar&plan=test&utm_source=g
 - "Find the longest-running protein powder ads in the US and group them by angle."
 - "Compare the hooks of my top 3 competitors' active ads and suggest 5 angles nobody is using."
 - "Score this ad copy and tell me what to fix before I launch it."
-- "What are the top TikTok ads in the UK this month, and what objective are they optimizing for?"
+- "What Google ads is nike.com running right now?"
 
 ## Pay per call over x402 (no account, no API key)
 Agents that hold USDC can skip sign-up and pay each call directly:
@@ -64,4 +66,4 @@ Agents that hold USDC can skip sign-up and pay each call directly:
 Settlement runs through Circle Gateway. Unpaid calls are never billed; failed or empty scans are refunded. A plain `GET` on a paid path returns the same 402 challenge, so agents and directories can read the price without paying.
 
 ## Data and privacy
-AdRadar only reads ads that Meta and TikTok publish in their public ad libraries. Privacy policy: https://adradarmcp.cloud/en/privacy
+AdRadar only reads ads that Meta and Google publish in their public ad libraries. Privacy policy: https://adradarmcp.cloud/en/privacy
