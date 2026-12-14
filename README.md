@@ -1,4 +1,4 @@
-# AdRadar MCP
+# AdRadar MCP: Meta Ads Radar MCP server
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/egggy1998-adradar-ojtm4a?v=3a24061e99fa17af6aed90452a8651c0)](https://m8ven.ai/mcp/egggy1998-adradar-ojtm4a?s=readme)
 

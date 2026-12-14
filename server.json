@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Egggy1998/adradar",
-  "title": "AdRadar",
+  "title": "AdRadar: Meta Ads Radar MCP",
   "description": "Search the Meta Ad Library from ChatGPT, Claude and Cursor: competitor Facebook and Instagram ads.",
   "websiteUrl": "https://adradarmcp.cloud/en/",
   "repository": { "url": "https://github.com/Egggy1998/adradar", "source": "github" },
