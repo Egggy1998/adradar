@@ -4,12 +4,13 @@
 
 <img src="assets/adradar-logo.svg" alt="AdRadar" height="48">
 
-Competitor ad research inside your AI agent. Ask Claude, ChatGPT or Cursor which Meta and Google ads your competitors keep running, and get them scored and explained.
+Competitor ad research inside your AI agent. Ask Claude, ChatGPT, Cursor or n8n which Meta and Google ads your competitors keep running, and get them ranked by Winning Score v2 (run time, creative reuse and copy signals) and explained. No Meta access token or ad account needed.
 
 - **Website:** https://adradarmcp.cloud/en/?utm_source=github&utm_medium=directory&utm_campaign=launch_w1
 - **MCP endpoint (Streamable HTTP):** `https://adradarmcp.cloud/mcp`
 - **Auth:** OAuth 2.1 (claude.ai, ChatGPT) or `Authorization: Bearer <your API key>` (or `?key=<your API key>` for clients that only accept a URL)
-- **Pricing:** $0.05 per scan, $1 for 20 scans to try. Credits never expire. Failed or empty scans are refunded automatically.
+- **Pricing:** $0.05 per scan. 3 free scans when you sign in with Google. Packs: $3 for 60 scans (trial), $5 for 100, $10 for 200, $25 for 600, $50 for 1,400. Credits never expire. Failed or empty scans are refunded automatically.
+- **Coverage:** Meta Ad Library (Facebook, Instagram) by keyword and country, plus Google Ads Transparency Center by domain or advertiser. AdRadar does not cover TikTok.
 
 > This repository holds the public listing (README + `server.json`) for directories and the MCP Registry. AdRadar is a hosted service; the server code is not open source.
 
