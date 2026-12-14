@@ -1,6 +1,6 @@
-# AdRadar for Hermes
+# AdRadar for Hermes: Meta Ads Radar MCP
 
-Competitor ad research inside Hermes. Ask which Meta and Google ads a niche or a competitor keeps running, and get each ad scored and explained.
+Search the Meta Ad Library from Hermes. Ask which Facebook and Instagram ads a niche or a competitor keeps running, and get each ad scored and explained. AdRadar is not affiliated with Meta Platforms.
 
 This package is configuration only (`plugin.json` + `mcp.json`). It adds AdRadar's hosted MCP server, `https://adradarmcp.cloud/mcp` (Streamable HTTP), to Hermes. There is no local code.
 
@@ -29,7 +29,7 @@ The package marks the server `untrusted` and declares these costs, so Hermes ask
 ## Example prompts
 
 - "Find the longest-running mushroom coffee ads in the US and group them by angle."
-- "What Google ads is nike.com running right now?"
+- "Which Facebook ads has gymshark kept running the longest in the UK?"
 - "Rate this ad copy and tell me what to fix before I launch it: ..."
 - "How many AdRadar credits do I have left?"
 

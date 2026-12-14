@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "adradar-mcp",
-  "version": "1.0.0",
-  "description": "Competitor ad research: search public Meta (Facebook, Instagram) ads and a domain's Google ads, scored by run time, hook, angle and a 0-100 Winning Score, and evaluate ad copy. Sign in with your AdRadar account.",
+  "version": "1.0.1",
+  "description": "Meta Ads Radar MCP: search the public Meta Ad Library for competitor Facebook and Instagram ads, ranked by run time, hook, angle and a 0-100 Winning Score, and evaluate ad copy. Sign in with your AdRadar account.",
   "author": {
     "name": "AdRadar",
     "email": "egg@adradarmcp.cloud",
@@ -11,7 +11,18 @@
   "homepage": "https://adradarmcp.cloud/en/",
   "repository": "https://github.com/Egggy1998/adradar",
   "license": "MIT",
-  "keywords": ["ads", "ad library", "competitor research", "meta ads", "google ads", "marketing", "mcp"],
+  "keywords": [
+    "meta ads",
+    "meta ads radar",
+    "meta ad library",
+    "facebook ads",
+    "facebook ad library",
+    "instagram ads",
+    "ad spy",
+    "competitor research",
+    "marketing",
+    "mcp"
+  ],
   "extensions": {
     "com.nousresearch.hermes": {
       "servers": {
